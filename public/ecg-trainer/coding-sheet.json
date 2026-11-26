@@ -1,0 +1,359 @@
+{
+ "version": 1,
+ "name": "PTB-XL SCP diagnostic statements (provisional)",
+ "negative_points_per_overcode": 1,
+ "diagnoses": [
+  {
+   "code": "NORM",
+   "label": "normal ECG",
+   "superclass": "NORM",
+   "subclass": "NORM",
+   "weight": 2,
+   "category": "diagnostic"
+  },
+  {
+   "code": "ALMI",
+   "label": "anterolateral myocardial infarction",
+   "superclass": "MI",
+   "subclass": "AMI",
+   "weight": 4,
+   "category": "diagnostic"
+  },
+  {
+   "code": "AMI",
+   "label": "anterior myocardial infarction",
+   "superclass": "MI",
+   "subclass": "AMI",
+   "weight": 4,
+   "category": "diagnostic"
+  },
+  {
+   "code": "ASMI",
+   "label": "anteroseptal myocardial infarction",
+   "superclass": "MI",
+   "subclass": "AMI",
+   "weight": 4,
+   "category": "diagnostic"
+  },
+  {
+   "code": "ILMI",
+   "label": "inferolateral myocardial infarction",
+   "superclass": "MI",
+   "subclass": "IMI",
+   "weight": 4,
+   "category": "diagnostic"
+  },
+  {
+   "code": "IMI",
+   "label": "inferior myocardial infarction",
+   "superclass": "MI",
+   "subclass": "IMI",
+   "weight": 4,
+   "category": "diagnostic"
+  },
+  {
+   "code": "INJAL",
+   "label": "subendocardial injury in anterolateral leads",
+   "superclass": "MI",
+   "subclass": "AMI",
+   "weight": 4,
+   "category": "diagnostic"
+  },
+  {
+   "code": "INJAS",
+   "label": "subendocardial injury in anteroseptal leads",
+   "superclass": "MI",
+   "subclass": "AMI",
+   "weight": 4,
+   "category": "diagnostic"
+  },
+  {
+   "code": "INJIL",
+   "label": "subendocardial injury in inferolateral leads",
+   "superclass": "MI",
+   "subclass": "IMI",
+   "weight": 4,
+   "category": "diagnostic"
+  },
+  {
+   "code": "INJIN",
+   "label": "subendocardial injury in inferior leads",
+   "superclass": "MI",
+   "subclass": "IMI",
+   "weight": 4,
+   "category": "diagnostic"
+  },
+  {
+   "code": "INJLA",
+   "label": "subendocardial injury in lateral leads",
+   "superclass": "MI",
+   "subclass": "AMI",
+   "weight": 4,
+   "category": "diagnostic"
+  },
+  {
+   "code": "IPLMI",
+   "label": "inferoposterolateral myocardial infarction",
+   "superclass": "MI",
+   "subclass": "IMI",
+   "weight": 4,
+   "category": "diagnostic"
+  },
+  {
+   "code": "IPMI",
+   "label": "inferoposterior myocardial infarction",
+   "superclass": "MI",
+   "subclass": "IMI",
+   "weight": 4,
+   "category": "diagnostic"
+  },
+  {
+   "code": "LMI",
+   "label": "lateral myocardial infarction",
+   "superclass": "MI",
+   "subclass": "LMI",
+   "weight": 4,
+   "category": "diagnostic"
+  },
+  {
+   "code": "PMI",
+   "label": "posterior myocardial infarction",
+   "superclass": "MI",
+   "subclass": "PMI",
+   "weight": 4,
+   "category": "diagnostic"
+  },
+  {
+   "code": "ANEUR",
+   "label": "ST-T changes compatible with ventricular aneurysm",
+   "superclass": "STTC",
+   "subclass": "STTC",
+   "weight": 2,
+   "category": "diagnostic"
+  },
+  {
+   "code": "DIG",
+   "label": "digitalis-effect",
+   "superclass": "STTC",
+   "subclass": "STTC",
+   "weight": 2,
+   "category": "diagnostic"
+  },
+  {
+   "code": "EL",
+   "label": "electrolytic disturbance or drug (former EDIS)",
+   "superclass": "STTC",
+   "subclass": "STTC",
+   "weight": 2,
+   "category": "diagnostic"
+  },
+  {
+   "code": "ISCAL",
+   "label": "ischemic in anterolateral leads",
+   "superclass": "STTC",
+   "subclass": "ISCA",
+   "weight": 2,
+   "category": "diagnostic"
+  },
+  {
+   "code": "ISCAN",
+   "label": "ischemic in anterior leads",
+   "superclass": "STTC",
+   "subclass": "ISCA",
+   "weight": 2,
+   "category": "diagnostic"
+  },
+  {
+   "code": "ISCAS",
+   "label": "ischemic in anteroseptal leads",
+   "superclass": "STTC",
+   "subclass": "ISCA",
+   "weight": 2,
+   "category": "diagnostic"
+  },
+  {
+   "code": "ISCIL",
+   "label": "ischemic in inferolateral leads",
+   "superclass": "STTC",
+   "subclass": "ISCI",
+   "weight": 2,
+   "category": "diagnostic"
+  },
+  {
+   "code": "ISCIN",
+   "label": "ischemic in inferior leads",
+   "superclass": "STTC",
+   "subclass": "ISCI",
+   "weight": 2,
+   "category": "diagnostic"
+  },
+  {
+   "code": "ISCLA",
+   "label": "ischemic in lateral leads",
+   "superclass": "STTC",
+   "subclass": "ISCA",
+   "weight": 2,
+   "category": "diagnostic"
+  },
+  {
+   "code": "ISC_",
+   "label": "non-specific ischemic",
+   "superclass": "STTC",
+   "subclass": "ISC_",
+   "weight": 2,
+   "category": "diagnostic"
+  },
+  {
+   "code": "LNGQT",
+   "label": "long QT-interval",
+   "superclass": "STTC",
+   "subclass": "STTC",
+   "weight": 2,
+   "category": "diagnostic"
+  },
+  {
+   "code": "NDT",
+   "label": "non-diagnostic T abnormalities",
+   "superclass": "STTC",
+   "subclass": "STTC",
+   "weight": 2,
+   "category": "diagnostic"
+  },
+  {
+   "code": "NST_",
+   "label": "non-specific ST changes",
+   "superclass": "STTC",
+   "subclass": "NST_",
+   "weight": 2,
+   "category": "diagnostic"
+  },
+  {
+   "code": "1AVB",
+   "label": "first degree AV block",
+   "superclass": "CD",
+   "subclass": "_AVB",
+   "weight": 3,
+   "category": "diagnostic"
+  },
+  {
+   "code": "2AVB",
+   "label": "second degree AV block",
+   "superclass": "CD",
+   "subclass": "_AVB",
+   "weight": 3,
+   "category": "diagnostic"
+  },
+  {
+   "code": "3AVB",
+   "label": "third degree AV block",
+   "superclass": "CD",
+   "subclass": "_AVB",
+   "weight": 3,
+   "category": "diagnostic"
+  },
+  {
+   "code": "CLBBB",
+   "label": "complete left bundle branch block",
+   "superclass": "CD",
+   "subclass": "CLBBB",
+   "weight": 3,
+   "category": "diagnostic"
+  },
+  {
+   "code": "CRBBB",
+   "label": "complete right bundle branch block",
+   "superclass": "CD",
+   "subclass": "CRBBB",
+   "weight": 3,
+   "category": "diagnostic"
+  },
+  {
+   "code": "ILBBB",
+   "label": "incomplete left bundle branch block",
+   "superclass": "CD",
+   "subclass": "ILBBB",
+   "weight": 3,
+   "category": "diagnostic"
+  },
+  {
+   "code": "IRBBB",
+   "label": "incomplete right bundle branch block",
+   "superclass": "CD",
+   "subclass": "IRBBB",
+   "weight": 3,
+   "category": "diagnostic"
+  },
+  {
+   "code": "IVCD",
+   "label": "non-specific intraventricular conduction disturbance (block)",
+   "superclass": "CD",
+   "subclass": "IVCD",
+   "weight": 3,
+   "category": "diagnostic"
+  },
+  {
+   "code": "LAFB",
+   "label": "left anterior fascicular block",
+   "superclass": "CD",
+   "subclass": "LAFB/LPFB",
+   "weight": 3,
+   "category": "diagnostic"
+  },
+  {
+   "code": "LPFB",
+   "label": "left posterior fascicular block",
+   "superclass": "CD",
+   "subclass": "LAFB/LPFB",
+   "weight": 3,
+   "category": "diagnostic"
+  },
+  {
+   "code": "WPW",
+   "label": "Wolf-Parkinson-White syndrome",
+   "superclass": "CD",
+   "subclass": "WPW",
+   "weight": 3,
+   "category": "diagnostic"
+  },
+  {
+   "code": "LAO/LAE",
+   "label": "left atrial overload/enlargement",
+   "superclass": "HYP",
+   "subclass": "LAO/LAE",
+   "weight": 3,
+   "category": "diagnostic"
+  },
+  {
+   "code": "LVH",
+   "label": "left ventricular hypertrophy",
+   "superclass": "HYP",
+   "subclass": "LVH",
+   "weight": 3,
+   "category": "diagnostic"
+  },
+  {
+   "code": "RAO/RAE",
+   "label": "right atrial overload/enlargement",
+   "superclass": "HYP",
+   "subclass": "RAO/RAE",
+   "weight": 3,
+   "category": "diagnostic"
+  },
+  {
+   "code": "RVH",
+   "label": "right ventricular hypertrophy",
+   "superclass": "HYP",
+   "subclass": "RVH",
+   "weight": 3,
+   "category": "diagnostic"
+  },
+  {
+   "code": "SEHYP",
+   "label": "septal hypertrophy",
+   "superclass": "HYP",
+   "subclass": "SEHYP",
+   "weight": 3,
+   "category": "diagnostic"
+  }
+ ]
+}

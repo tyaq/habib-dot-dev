@@ -1,0 +1,1335 @@
+[
+ {
+  "id": 1,
+  "image": "ecgs/1.png",
+  "superclass": "NORM",
+  "diagnoses": [
+   "NORM"
+  ],
+  "age": 56.0,
+  "sex": 1
+ },
+ {
+  "id": 2,
+  "image": "ecgs/2.png",
+  "superclass": "NORM",
+  "diagnoses": [
+   "NORM"
+  ],
+  "age": 19.0,
+  "sex": 0
+ },
+ {
+  "id": 3,
+  "image": "ecgs/3.png",
+  "superclass": "NORM",
+  "diagnoses": [
+   "NORM"
+  ],
+  "age": 37.0,
+  "sex": 1
+ },
+ {
+  "id": 4,
+  "image": "ecgs/4.png",
+  "superclass": "NORM",
+  "diagnoses": [
+   "NORM"
+  ],
+  "age": 24.0,
+  "sex": 0
+ },
+ {
+  "id": 5,
+  "image": "ecgs/5.png",
+  "superclass": "NORM",
+  "diagnoses": [
+   "NORM"
+  ],
+  "age": 19.0,
+  "sex": 1
+ },
+ {
+  "id": 6,
+  "image": "ecgs/6.png",
+  "superclass": "NORM",
+  "diagnoses": [
+   "NORM"
+  ],
+  "age": 18.0,
+  "sex": 1
+ },
+ {
+  "id": 7,
+  "image": "ecgs/7.png",
+  "superclass": "NORM",
+  "diagnoses": [
+   "NORM"
+  ],
+  "age": 54.0,
+  "sex": 0
+ },
+ {
+  "id": 9,
+  "image": "ecgs/9.png",
+  "superclass": "NORM",
+  "diagnoses": [
+   "NORM"
+  ],
+  "age": 55.0,
+  "sex": 0
+ },
+ {
+  "id": 10,
+  "image": "ecgs/10.png",
+  "superclass": "NORM",
+  "diagnoses": [
+   "NORM"
+  ],
+  "age": 22.0,
+  "sex": 1
+ },
+ {
+  "id": 11,
+  "image": "ecgs/11.png",
+  "superclass": "NORM",
+  "diagnoses": [
+   "NORM"
+  ],
+  "age": 20.0,
+  "sex": 1
+ },
+ {
+  "id": 12,
+  "image": "ecgs/12.png",
+  "superclass": "NORM",
+  "diagnoses": [
+   "NORM"
+  ],
+  "age": 43.0,
+  "sex": 1
+ },
+ {
+  "id": 13,
+  "image": "ecgs/13.png",
+  "superclass": "NORM",
+  "diagnoses": [
+   "NORM"
+  ],
+  "age": 58.0,
+  "sex": 1
+ },
+ {
+  "id": 14,
+  "image": "ecgs/14.png",
+  "superclass": "NORM",
+  "diagnoses": [
+   "NORM"
+  ],
+  "age": 19.0,
+  "sex": 1
+ },
+ {
+  "id": 15,
+  "image": "ecgs/15.png",
+  "superclass": "NORM",
+  "diagnoses": [
+   "NORM"
+  ],
+  "age": 17.0,
+  "sex": 1
+ },
+ {
+  "id": 16,
+  "image": "ecgs/16.png",
+  "superclass": "NORM",
+  "diagnoses": [
+   "NORM"
+  ],
+  "age": 49.0,
+  "sex": 0
+ },
+ {
+  "id": 19,
+  "image": "ecgs/19.png",
+  "superclass": "NORM",
+  "diagnoses": [
+   "NORM"
+  ],
+  "age": 20.0,
+  "sex": 0
+ },
+ {
+  "id": 21,
+  "image": "ecgs/21.png",
+  "superclass": "NORM",
+  "diagnoses": [
+   "NORM"
+  ],
+  "age": 19.0,
+  "sex": 1
+ },
+ {
+  "id": 22,
+  "image": "ecgs/22.png",
+  "superclass": "STTC",
+  "diagnoses": [
+   "NDT"
+  ],
+  "age": 17.0,
+  "sex": 1
+ },
+ {
+  "id": 24,
+  "image": "ecgs/24.png",
+  "superclass": "NORM",
+  "diagnoses": [
+   "NORM"
+  ],
+  "age": 41.0,
+  "sex": 0
+ },
+ {
+  "id": 25,
+  "image": "ecgs/25.png",
+  "superclass": "NORM",
+  "diagnoses": [
+   "NORM"
+  ],
+  "age": 19.0,
+  "sex": 1
+ },
+ {
+  "id": 26,
+  "image": "ecgs/26.png",
+  "superclass": "STTC",
+  "diagnoses": [
+   "DIG",
+   "NST_"
+  ],
+  "age": 56.0,
+  "sex": 0
+ },
+ {
+  "id": 27,
+  "image": "ecgs/27.png",
+  "superclass": "NORM",
+  "diagnoses": [
+   "NORM"
+  ],
+  "age": 56.0,
+  "sex": 0
+ },
+ {
+  "id": 28,
+  "image": "ecgs/28.png",
+  "superclass": "STTC",
+  "diagnoses": [
+   "DIG",
+   "NST_"
+  ],
+  "age": 56.0,
+  "sex": 0
+ },
+ {
+  "id": 29,
+  "image": "ecgs/29.png",
+  "superclass": "NORM",
+  "diagnoses": [
+   "NORM"
+  ],
+  "age": 18.0,
+  "sex": 1
+ },
+ {
+  "id": 30,
+  "image": "ecgs/30.png",
+  "superclass": "HYP",
+  "diagnoses": [
+   "LVH"
+  ],
+  "age": 25.0,
+  "sex": 0
+ },
+ {
+  "id": 31,
+  "image": "ecgs/31.png",
+  "superclass": "NORM",
+  "diagnoses": [
+   "NORM"
+  ],
+  "age": 24.0,
+  "sex": 1
+ },
+ {
+  "id": 32,
+  "image": "ecgs/32.png",
+  "superclass": "CD",
+  "diagnoses": [
+   "LPFB"
+  ],
+  "age": 18.0,
+  "sex": 0
+ },
+ {
+  "id": 33,
+  "image": "ecgs/33.png",
+  "superclass": "NORM",
+  "diagnoses": [
+   "NORM"
+  ],
+  "age": 49.0,
+  "sex": 1
+ },
+ {
+  "id": 35,
+  "image": "ecgs/35.png",
+  "superclass": "NORM",
+  "diagnoses": [
+   "NORM"
+  ],
+  "age": 20.0,
+  "sex": 0
+ },
+ {
+  "id": 39,
+  "image": "ecgs/39.png",
+  "superclass": "STTC",
+  "diagnoses": [
+   "DIG",
+   "LNGQT",
+   "NST_"
+  ],
+  "age": 56.0,
+  "sex": 0
+ },
+ {
+  "id": 41,
+  "image": "ecgs/41.png",
+  "superclass": "CD",
+  "diagnoses": [
+   "LAFB"
+  ],
+  "age": 42.0,
+  "sex": 0
+ },
+ {
+  "id": 45,
+  "image": "ecgs/45.png",
+  "superclass": "CD",
+  "diagnoses": [
+   "IRBBB",
+   "RAO/RAE"
+  ],
+  "age": 51.0,
+  "sex": 0
+ },
+ {
+  "id": 48,
+  "image": "ecgs/48.png",
+  "superclass": "STTC",
+  "diagnoses": [
+   "NDT"
+  ],
+  "age": 23.0,
+  "sex": 1
+ },
+ {
+  "id": 49,
+  "image": "ecgs/49.png",
+  "superclass": "CD",
+  "diagnoses": [
+   "IVCD"
+  ],
+  "age": 23.0,
+  "sex": 0
+ },
+ {
+  "id": 50,
+  "image": "ecgs/50.png",
+  "superclass": "CD",
+  "diagnoses": [
+   "IVCD"
+  ],
+  "age": 59.0,
+  "sex": 1
+ },
+ {
+  "id": 52,
+  "image": "ecgs/52.png",
+  "superclass": "CD",
+  "diagnoses": [
+   "IRBBB"
+  ],
+  "age": 35.0,
+  "sex": 0
+ },
+ {
+  "id": 54,
+  "image": "ecgs/54.png",
+  "superclass": "STTC",
+  "diagnoses": [
+   "NDT"
+  ],
+  "age": 55.0,
+  "sex": 0
+ },
+ {
+  "id": 65,
+  "image": "ecgs/65.png",
+  "superclass": "CD",
+  "diagnoses": [
+   "IRBBB"
+  ],
+  "age": 62.0,
+  "sex": 0
+ },
+ {
+  "id": 77,
+  "image": "ecgs/77.png",
+  "superclass": "CD",
+  "diagnoses": [
+   "AMI",
+   "IRBBB"
+  ],
+  "age": 43.0,
+  "sex": 0
+ },
+ {
+  "id": 87,
+  "image": "ecgs/87.png",
+  "superclass": "STTC",
+  "diagnoses": [
+   "IRBBB",
+   "NDT"
+  ],
+  "age": 19.0,
+  "sex": 0
+ },
+ {
+  "id": 96,
+  "image": "ecgs/96.png",
+  "superclass": "HYP",
+  "diagnoses": [
+   "LVH"
+  ],
+  "age": 31.0,
+  "sex": 0
+ },
+ {
+  "id": 102,
+  "image": "ecgs/102.png",
+  "superclass": "CD",
+  "diagnoses": [
+   "1AVB",
+   "ISCAL"
+  ],
+  "age": 64.0,
+  "sex": 0
+ },
+ {
+  "id": 103,
+  "image": "ecgs/103.png",
+  "superclass": "CD",
+  "diagnoses": [
+   "LAFB"
+  ],
+  "age": 39.0,
+  "sex": 0
+ },
+ {
+  "id": 116,
+  "image": "ecgs/116.png",
+  "superclass": "STTC",
+  "diagnoses": [
+   "NDT"
+  ],
+  "age": 49.0,
+  "sex": 1
+ },
+ {
+  "id": 127,
+  "image": "ecgs/127.png",
+  "superclass": "STTC",
+  "diagnoses": [
+   "NDT"
+  ],
+  "age": 22.0,
+  "sex": 1
+ },
+ {
+  "id": 128,
+  "image": "ecgs/128.png",
+  "superclass": "STTC",
+  "diagnoses": [
+   "NDT"
+  ],
+  "age": 33.0,
+  "sex": 0
+ },
+ {
+  "id": 133,
+  "image": "ecgs/133.png",
+  "superclass": "STTC",
+  "diagnoses": [
+   "NDT"
+  ],
+  "age": 51.0,
+  "sex": 0
+ },
+ {
+  "id": 134,
+  "image": "ecgs/134.png",
+  "superclass": "STTC",
+  "diagnoses": [
+   "NDT"
+  ],
+  "age": 68.0,
+  "sex": 0
+ },
+ {
+  "id": 135,
+  "image": "ecgs/135.png",
+  "superclass": "STTC",
+  "diagnoses": [
+   "ISCAL"
+  ],
+  "age": 67.0,
+  "sex": 1
+ },
+ {
+  "id": 138,
+  "image": "ecgs/138.png",
+  "superclass": "HYP",
+  "diagnoses": [
+   "LVH"
+  ],
+  "age": 74.0,
+  "sex": 1
+ },
+ {
+  "id": 146,
+  "image": "ecgs/146.png",
+  "superclass": "STTC",
+  "diagnoses": [
+   "ISCLA",
+   "SEHYP"
+  ],
+  "age": 45.0,
+  "sex": 0
+ },
+ {
+  "id": 148,
+  "image": "ecgs/148.png",
+  "superclass": "STTC",
+  "diagnoses": [
+   "NDT"
+  ],
+  "age": 81.0,
+  "sex": 1
+ },
+ {
+  "id": 152,
+  "image": "ecgs/152.png",
+  "superclass": "STTC",
+  "diagnoses": [
+   "ISCIL",
+   "LMI"
+  ],
+  "age": 70.0,
+  "sex": 1
+ },
+ {
+  "id": 154,
+  "image": "ecgs/154.png",
+  "superclass": "CD",
+  "diagnoses": [
+   "IRBBB"
+  ],
+  "age": 59.0,
+  "sex": 1
+ },
+ {
+  "id": 157,
+  "image": "ecgs/157.png",
+  "superclass": "CD",
+  "diagnoses": [
+   "LAFB"
+  ],
+  "age": 74.0,
+  "sex": 1
+ },
+ {
+  "id": 160,
+  "image": "ecgs/160.png",
+  "superclass": "STTC",
+  "diagnoses": [
+   "NST_"
+  ],
+  "age": 68.0,
+  "sex": 1
+ },
+ {
+  "id": 162,
+  "image": "ecgs/162.png",
+  "superclass": "CD",
+  "diagnoses": [
+   "ASMI",
+   "ISC_",
+   "LAFB",
+   "LVH"
+  ],
+  "age": 85.0,
+  "sex": 1
+ },
+ {
+  "id": 164,
+  "image": "ecgs/164.png",
+  "superclass": "STTC",
+  "diagnoses": [
+   "ISCAL"
+  ],
+  "age": 26.0,
+  "sex": 1
+ },
+ {
+  "id": 167,
+  "image": "ecgs/167.png",
+  "superclass": "STTC",
+  "diagnoses": [
+   "ISCAL"
+  ],
+  "age": 54.0,
+  "sex": 0
+ },
+ {
+  "id": 169,
+  "image": "ecgs/169.png",
+  "superclass": "CD",
+  "diagnoses": [
+   "IRBBB"
+  ],
+  "age": 68.0,
+  "sex": 0
+ },
+ {
+  "id": 170,
+  "image": "ecgs/170.png",
+  "superclass": "STTC",
+  "diagnoses": [
+   "NST_"
+  ],
+  "age": 77.0,
+  "sex": 1
+ },
+ {
+  "id": 171,
+  "image": "ecgs/171.png",
+  "superclass": "STTC",
+  "diagnoses": [
+   "ISCIL"
+  ],
+  "age": 62.0,
+  "sex": 0
+ },
+ {
+  "id": 177,
+  "image": "ecgs/177.png",
+  "superclass": "MI",
+  "diagnoses": [
+   "ASMI"
+  ],
+  "age": 73.0,
+  "sex": 0
+ },
+ {
+  "id": 180,
+  "image": "ecgs/180.png",
+  "superclass": "CD",
+  "diagnoses": [
+   "CLBBB"
+  ],
+  "age": 81.0,
+  "sex": 1
+ },
+ {
+  "id": 186,
+  "image": "ecgs/186.png",
+  "superclass": "STTC",
+  "diagnoses": [
+   "ISCAS"
+  ],
+  "age": 60.0,
+  "sex": 1
+ },
+ {
+  "id": 188,
+  "image": "ecgs/188.png",
+  "superclass": "CD",
+  "diagnoses": [
+   "IRBBB"
+  ],
+  "age": 67.0,
+  "sex": 0
+ },
+ {
+  "id": 192,
+  "image": "ecgs/192.png",
+  "superclass": "CD",
+  "diagnoses": [
+   "IRBBB"
+  ],
+  "age": 34.0,
+  "sex": 0
+ },
+ {
+  "id": 195,
+  "image": "ecgs/195.png",
+  "superclass": "CD",
+  "diagnoses": [
+   "CRBBB"
+  ],
+  "age": 51.0,
+  "sex": 0
+ },
+ {
+  "id": 210,
+  "image": "ecgs/210.png",
+  "superclass": "MI",
+  "diagnoses": [
+   "IMI"
+  ],
+  "age": 58.0,
+  "sex": 0
+ },
+ {
+  "id": 217,
+  "image": "ecgs/217.png",
+  "superclass": "STTC",
+  "diagnoses": [
+   "NDT"
+  ],
+  "age": 78.0,
+  "sex": 1
+ },
+ {
+  "id": 220,
+  "image": "ecgs/220.png",
+  "superclass": "CD",
+  "diagnoses": [
+   "LAFB"
+  ],
+  "age": 46.0,
+  "sex": 1
+ },
+ {
+  "id": 226,
+  "image": "ecgs/226.png",
+  "superclass": "CD",
+  "diagnoses": [
+   "LAFB"
+  ],
+  "age": 83.0,
+  "sex": 1
+ },
+ {
+  "id": 238,
+  "image": "ecgs/238.png",
+  "superclass": "CD",
+  "diagnoses": [
+   "LAFB"
+  ],
+  "age": 69.0,
+  "sex": 0
+ },
+ {
+  "id": 255,
+  "image": "ecgs/255.png",
+  "superclass": "CD",
+  "diagnoses": [
+   "IRBBB"
+  ],
+  "age": 300.0,
+  "sex": 1
+ },
+ {
+  "id": 256,
+  "image": "ecgs/256.png",
+  "superclass": "CD",
+  "diagnoses": [
+   "CLBBB"
+  ],
+  "age": 300.0,
+  "sex": 1
+ },
+ {
+  "id": 259,
+  "image": "ecgs/259.png",
+  "superclass": "STTC",
+  "diagnoses": [
+   "ISCIL"
+  ],
+  "age": 63.0,
+  "sex": 1
+ },
+ {
+  "id": 276,
+  "image": "ecgs/276.png",
+  "superclass": "STTC",
+  "diagnoses": [
+   "NDT"
+  ],
+  "age": 76.0,
+  "sex": 1
+ },
+ {
+  "id": 279,
+  "image": "ecgs/279.png",
+  "superclass": "CD",
+  "diagnoses": [
+   "CLBBB"
+  ],
+  "age": 300.0,
+  "sex": 0
+ },
+ {
+  "id": 285,
+  "image": "ecgs/285.png",
+  "superclass": "CD",
+  "diagnoses": [
+   "LAFB"
+  ],
+  "age": 70.0,
+  "sex": 0
+ },
+ {
+  "id": 286,
+  "image": "ecgs/286.png",
+  "superclass": "CD",
+  "diagnoses": [
+   "CLBBB"
+  ],
+  "age": 81.0,
+  "sex": 1
+ },
+ {
+  "id": 290,
+  "image": "ecgs/290.png",
+  "superclass": "MI",
+  "diagnoses": [
+   "IMI"
+  ],
+  "age": 73.0,
+  "sex": 0
+ },
+ {
+  "id": 295,
+  "image": "ecgs/295.png",
+  "superclass": "STTC",
+  "diagnoses": [
+   "NST_"
+  ],
+  "age": 64.0,
+  "sex": 1
+ },
+ {
+  "id": 306,
+  "image": "ecgs/306.png",
+  "superclass": "STTC",
+  "diagnoses": [
+   "NDT"
+  ],
+  "age": 61.0,
+  "sex": 1
+ },
+ {
+  "id": 320,
+  "image": "ecgs/320.png",
+  "superclass": "STTC",
+  "diagnoses": [
+   "LNGQT"
+  ],
+  "age": 79.0,
+  "sex": 0
+ },
+ {
+  "id": 325,
+  "image": "ecgs/325.png",
+  "superclass": "MI",
+  "diagnoses": [
+   "IMI"
+  ],
+  "age": 72.0,
+  "sex": 0
+ },
+ {
+  "id": 326,
+  "image": "ecgs/326.png",
+  "superclass": "STTC",
+  "diagnoses": [
+   "NST_"
+  ],
+  "age": 64.0,
+  "sex": 1
+ },
+ {
+  "id": 328,
+  "image": "ecgs/328.png",
+  "superclass": "STTC",
+  "diagnoses": [
+   "NDT"
+  ],
+  "age": 69.0,
+  "sex": 1
+ },
+ {
+  "id": 331,
+  "image": "ecgs/331.png",
+  "superclass": "CD",
+  "diagnoses": [
+   "LAFB"
+  ],
+  "age": 78.0,
+  "sex": 1
+ },
+ {
+  "id": 338,
+  "image": "ecgs/338.png",
+  "superclass": "CD",
+  "diagnoses": [
+   "CLBBB"
+  ],
+  "age": 69.0,
+  "sex": 1
+ },
+ {
+  "id": 348,
+  "image": "ecgs/348.png",
+  "superclass": "CD",
+  "diagnoses": [
+   "LAFB"
+  ],
+  "age": 83.0,
+  "sex": 1
+ },
+ {
+  "id": 350,
+  "image": "ecgs/350.png",
+  "superclass": "CD",
+  "diagnoses": [
+   "LAFB"
+  ],
+  "age": 80.0,
+  "sex": 1
+ },
+ {
+  "id": 453,
+  "image": "ecgs/453.png",
+  "superclass": "MI",
+  "diagnoses": [
+   "IMI"
+  ],
+  "age": 59.0,
+  "sex": 0
+ },
+ {
+  "id": 492,
+  "image": "ecgs/492.png",
+  "superclass": "MI",
+  "diagnoses": [
+   "ASMI"
+  ],
+  "age": 79.0,
+  "sex": 1
+ },
+ {
+  "id": 514,
+  "image": "ecgs/514.png",
+  "superclass": "MI",
+  "diagnoses": [
+   "ILMI"
+  ],
+  "age": 61.0,
+  "sex": 1
+ },
+ {
+  "id": 518,
+  "image": "ecgs/518.png",
+  "superclass": "MI",
+  "diagnoses": [
+   "ASMI"
+  ],
+  "age": 76.0,
+  "sex": 0
+ },
+ {
+  "id": 526,
+  "image": "ecgs/526.png",
+  "superclass": "MI",
+  "diagnoses": [
+   "ASMI"
+  ],
+  "age": 69.0,
+  "sex": 0
+ },
+ {
+  "id": 532,
+  "image": "ecgs/532.png",
+  "superclass": "MI",
+  "diagnoses": [
+   "IMI"
+  ],
+  "age": 73.0,
+  "sex": 1
+ },
+ {
+  "id": 542,
+  "image": "ecgs/542.png",
+  "superclass": "HYP",
+  "diagnoses": [
+   "LVH"
+  ],
+  "age": 43.0,
+  "sex": 0
+ },
+ {
+  "id": 567,
+  "image": "ecgs/567.png",
+  "superclass": "MI",
+  "diagnoses": [
+   "IMI"
+  ],
+  "age": 77.0,
+  "sex": 1
+ },
+ {
+  "id": 579,
+  "image": "ecgs/579.png",
+  "superclass": "MI",
+  "diagnoses": [
+   "IMI"
+  ],
+  "age": 79.0,
+  "sex": 1
+ },
+ {
+  "id": 599,
+  "image": "ecgs/599.png",
+  "superclass": "MI",
+  "diagnoses": [
+   "ASMI"
+  ],
+  "age": 73.0,
+  "sex": 1
+ },
+ {
+  "id": 601,
+  "image": "ecgs/601.png",
+  "superclass": "MI",
+  "diagnoses": [
+   "IMI"
+  ],
+  "age": 77.0,
+  "sex": 1
+ },
+ {
+  "id": 661,
+  "image": "ecgs/661.png",
+  "superclass": "MI",
+  "diagnoses": [
+   "IMI"
+  ],
+  "age": 56.0,
+  "sex": 0
+ },
+ {
+  "id": 827,
+  "image": "ecgs/827.png",
+  "superclass": "MI",
+  "diagnoses": [
+   "ILMI"
+  ],
+  "age": 59.0,
+  "sex": 0
+ },
+ {
+  "id": 855,
+  "image": "ecgs/855.png",
+  "superclass": "HYP",
+  "diagnoses": [
+   "SEHYP"
+  ],
+  "age": 88.0,
+  "sex": 1
+ },
+ {
+  "id": 912,
+  "image": "ecgs/912.png",
+  "superclass": "MI",
+  "diagnoses": [
+   "INJAS"
+  ],
+  "age": 76.0,
+  "sex": 0
+ },
+ {
+  "id": 914,
+  "image": "ecgs/914.png",
+  "superclass": "MI",
+  "diagnoses": [
+   "ALMI"
+  ],
+  "age": 68.0,
+  "sex": 0
+ },
+ {
+  "id": 947,
+  "image": "ecgs/947.png",
+  "superclass": "MI",
+  "diagnoses": [
+   "ILMI"
+  ],
+  "age": 71.0,
+  "sex": 1
+ },
+ {
+  "id": 1081,
+  "image": "ecgs/1081.png",
+  "superclass": "MI",
+  "diagnoses": [
+   "IPLMI"
+  ],
+  "age": 82.0,
+  "sex": 1
+ },
+ {
+  "id": 1198,
+  "image": "ecgs/1198.png",
+  "superclass": "HYP",
+  "diagnoses": [
+   "LVH"
+  ],
+  "age": 74.0,
+  "sex": 1
+ },
+ {
+  "id": 1211,
+  "image": "ecgs/1211.png",
+  "superclass": "HYP",
+  "diagnoses": [
+   "LVH"
+  ],
+  "age": 38.0,
+  "sex": 0
+ },
+ {
+  "id": 1227,
+  "image": "ecgs/1227.png",
+  "superclass": "MI",
+  "diagnoses": [
+   "IMI"
+  ],
+  "age": 40.0,
+  "sex": 0
+ },
+ {
+  "id": 1228,
+  "image": "ecgs/1228.png",
+  "superclass": "HYP",
+  "diagnoses": [
+   "RAO/RAE"
+  ],
+  "age": 78.0,
+  "sex": 0
+ },
+ {
+  "id": 1275,
+  "image": "ecgs/1275.png",
+  "superclass": "MI",
+  "diagnoses": [
+   "ASMI"
+  ],
+  "age": 79.0,
+  "sex": 0
+ },
+ {
+  "id": 1278,
+  "image": "ecgs/1278.png",
+  "superclass": "MI",
+  "diagnoses": [
+   "ASMI"
+  ],
+  "age": 33.0,
+  "sex": 1
+ },
+ {
+  "id": 1324,
+  "image": "ecgs/1324.png",
+  "superclass": "MI",
+  "diagnoses": [
+   "ASMI"
+  ],
+  "age": 82.0,
+  "sex": 1
+ },
+ {
+  "id": 1370,
+  "image": "ecgs/1370.png",
+  "superclass": "HYP",
+  "diagnoses": [
+   "LVH"
+  ],
+  "age": 27.0,
+  "sex": 1
+ },
+ {
+  "id": 1385,
+  "image": "ecgs/1385.png",
+  "superclass": "HYP",
+  "diagnoses": [
+   "LVH"
+  ],
+  "age": 78.0,
+  "sex": 0
+ },
+ {
+  "id": 1451,
+  "image": "ecgs/1451.png",
+  "superclass": "HYP",
+  "diagnoses": [
+   "LVH"
+  ],
+  "age": 69.0,
+  "sex": 1
+ },
+ {
+  "id": 1670,
+  "image": "ecgs/1670.png",
+  "superclass": "HYP",
+  "diagnoses": [
+   "RAO/RAE"
+  ],
+  "age": 45.0,
+  "sex": 1
+ },
+ {
+  "id": 1785,
+  "image": "ecgs/1785.png",
+  "superclass": "HYP",
+  "diagnoses": [
+   "RAO/RAE"
+  ],
+  "age": 81.0,
+  "sex": 0
+ },
+ {
+  "id": 1851,
+  "image": "ecgs/1851.png",
+  "superclass": "HYP",
+  "diagnoses": [
+   "LVH"
+  ],
+  "age": 79.0,
+  "sex": 1
+ },
+ {
+  "id": 1996,
+  "image": "ecgs/1996.png",
+  "superclass": "HYP",
+  "diagnoses": [
+   "LVH"
+  ],
+  "age": 85.0,
+  "sex": 1
+ },
+ {
+  "id": 2076,
+  "image": "ecgs/2076.png",
+  "superclass": "HYP",
+  "diagnoses": [
+   "LVH"
+  ],
+  "age": 49.0,
+  "sex": 0
+ },
+ {
+  "id": 2175,
+  "image": "ecgs/2175.png",
+  "superclass": "HYP",
+  "diagnoses": [
+   "LVH"
+  ],
+  "age": 62.0,
+  "sex": 0
+ },
+ {
+  "id": 2289,
+  "image": "ecgs/2289.png",
+  "superclass": "HYP",
+  "diagnoses": [
+   "LVH"
+  ],
+  "age": 61.0,
+  "sex": 0
+ },
+ {
+  "id": 2415,
+  "image": "ecgs/2415.png",
+  "superclass": "HYP",
+  "diagnoses": [
+   "SEHYP"
+  ],
+  "age": 59.0,
+  "sex": 1
+ },
+ {
+  "id": 2417,
+  "image": "ecgs/2417.png",
+  "superclass": "HYP",
+  "diagnoses": [
+   "RVH"
+  ],
+  "age": 78.0,
+  "sex": 1
+ },
+ {
+  "id": 2494,
+  "image": "ecgs/2494.png",
+  "superclass": "HYP",
+  "diagnoses": [
+   "LVH"
+  ],
+  "age": 30.0,
+  "sex": 0
+ },
+ {
+  "id": 2706,
+  "image": "ecgs/2706.png",
+  "superclass": "HYP",
+  "diagnoses": [
+   "LVH"
+  ],
+  "age": 64.0,
+  "sex": 0
+ },
+ {
+  "id": 2858,
+  "image": "ecgs/2858.png",
+  "superclass": "HYP",
+  "diagnoses": [
+   "LVH"
+  ],
+  "age": 51.0,
+  "sex": 0
+ },
+ {
+  "id": 2911,
+  "image": "ecgs/2911.png",
+  "superclass": "HYP",
+  "diagnoses": [
+   "LVH"
+  ],
+  "age": 40.0,
+  "sex": 0
+ }
+]
