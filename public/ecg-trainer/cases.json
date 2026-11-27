@@ -4,8 +4,8 @@
   "image": "ecgs/1.png",
   "superclass": "NORM",
   "diagnoses": [
-   "B1",
-   "B8"
+   "A1",
+   "A7"
   ],
   "age": 56.0,
   "sex": 1
@@ -15,8 +15,8 @@
   "image": "ecgs/2.png",
   "superclass": "NORM",
   "diagnoses": [
-   "B1",
-   "B11"
+   "A1",
+   "A9"
   ],
   "age": 19.0,
   "sex": 0
@@ -26,8 +26,8 @@
   "image": "ecgs/3.png",
   "superclass": "NORM",
   "diagnoses": [
-   "B1",
-   "B8"
+   "A1",
+   "A7"
   ],
   "age": 37.0,
   "sex": 1
@@ -37,8 +37,8 @@
   "image": "ecgs/4.png",
   "superclass": "NORM",
   "diagnoses": [
-   "B1",
-   "B8"
+   "A1",
+   "A7"
   ],
   "age": 24.0,
   "sex": 0
@@ -48,8 +48,8 @@
   "image": "ecgs/5.png",
   "superclass": "NORM",
   "diagnoses": [
-   "B1",
-   "B8"
+   "A1",
+   "A7"
   ],
   "age": 19.0,
   "sex": 1
@@ -59,8 +59,8 @@
   "image": "ecgs/6.png",
   "superclass": "NORM",
   "diagnoses": [
-   "B1",
-   "B8"
+   "A1",
+   "A7"
   ],
   "age": 18.0,
   "sex": 1
@@ -70,8 +70,8 @@
   "image": "ecgs/7.png",
   "superclass": "NORM",
   "diagnoses": [
-   "B1",
-   "B8"
+   "A1",
+   "A7"
   ],
   "age": 54.0,
   "sex": 0
@@ -81,8 +81,8 @@
   "image": "ecgs/9.png",
   "superclass": "NORM",
   "diagnoses": [
-   "B1",
-   "B8"
+   "A1",
+   "A7"
   ],
   "age": 55.0,
   "sex": 0
@@ -92,8 +92,8 @@
   "image": "ecgs/10.png",
   "superclass": "NORM",
   "diagnoses": [
-   "B1",
-   "B8"
+   "A1",
+   "A7"
   ],
   "age": 22.0,
   "sex": 1
@@ -103,8 +103,8 @@
   "image": "ecgs/11.png",
   "superclass": "NORM",
   "diagnoses": [
-   "B1",
-   "B8"
+   "A1",
+   "A7"
   ],
   "age": 20.0,
   "sex": 1
@@ -114,8 +114,8 @@
   "image": "ecgs/12.png",
   "superclass": "NORM",
   "diagnoses": [
-   "B1",
-   "B11"
+   "A1",
+   "A9"
   ],
   "age": 43.0,
   "sex": 1
@@ -125,8 +125,8 @@
   "image": "ecgs/13.png",
   "superclass": "NORM",
   "diagnoses": [
-   "B1",
-   "B8"
+   "A1",
+   "A7"
   ],
   "age": 58.0,
   "sex": 1
@@ -136,8 +136,8 @@
   "image": "ecgs/14.png",
   "superclass": "NORM",
   "diagnoses": [
-   "B1",
-   "B8"
+   "A1",
+   "A7"
   ],
   "age": 19.0,
   "sex": 1
@@ -147,8 +147,8 @@
   "image": "ecgs/15.png",
   "superclass": "NORM",
   "diagnoses": [
-   "B1",
-   "B8"
+   "A1",
+   "A7"
   ],
   "age": 17.0,
   "sex": 1
@@ -158,8 +158,8 @@
   "image": "ecgs/16.png",
   "superclass": "NORM",
   "diagnoses": [
-   "B1",
-   "B8"
+   "A1",
+   "A7"
   ],
   "age": 49.0,
   "sex": 0
@@ -169,8 +169,8 @@
   "image": "ecgs/19.png",
   "superclass": "NORM",
   "diagnoses": [
-   "B1",
-   "B8"
+   "A1",
+   "A7"
   ],
   "age": 20.0,
   "sex": 0
@@ -180,8 +180,8 @@
   "image": "ecgs/21.png",
   "superclass": "NORM",
   "diagnoses": [
-   "B1",
-   "B8"
+   "A1",
+   "A7"
   ],
   "age": 19.0,
   "sex": 1
@@ -191,8 +191,8 @@
   "image": "ecgs/22.png",
   "superclass": "STTC",
   "diagnoses": [
-   "B8",
-   "B87"
+   "A63",
+   "A7"
   ],
   "age": 17.0,
   "sex": 1
@@ -202,8 +202,8 @@
   "image": "ecgs/24.png",
   "superclass": "NORM",
   "diagnoses": [
-   "B1",
-   "B8"
+   "A1",
+   "A7"
   ],
   "age": 41.0,
   "sex": 0
@@ -213,8 +213,8 @@
   "image": "ecgs/25.png",
   "superclass": "NORM",
   "diagnoses": [
-   "B1",
-   "B8"
+   "A1",
+   "A7"
   ],
   "age": 19.0,
   "sex": 1
@@ -224,9 +224,8 @@
   "image": "ecgs/26.png",
   "superclass": "STTC",
   "diagnoses": [
-   "B25",
-   "B87",
-   "B97"
+   "A63",
+   "A7"
   ],
   "age": 56.0,
   "sex": 0
@@ -236,8 +235,8 @@
   "image": "ecgs/27.png",
   "superclass": "NORM",
   "diagnoses": [
-   "B1",
-   "B8"
+   "A1",
+   "A7"
   ],
   "age": 56.0,
   "sex": 0
@@ -247,9 +246,8 @@
   "image": "ecgs/28.png",
   "superclass": "STTC",
   "diagnoses": [
-   "B8",
-   "B87",
-   "B97"
+   "A63",
+   "A7"
   ],
   "age": 56.0,
   "sex": 0
@@ -259,8 +257,8 @@
   "image": "ecgs/29.png",
   "superclass": "NORM",
   "diagnoses": [
-   "B1",
-   "B8"
+   "A1",
+   "A7"
   ],
   "age": 18.0,
   "sex": 1
@@ -270,8 +268,8 @@
   "image": "ecgs/30.png",
   "superclass": "HYP",
   "diagnoses": [
-   "B59",
-   "B8"
+   "A40",
+   "A7"
   ],
   "age": 25.0,
   "sex": 0
@@ -281,8 +279,8 @@
   "image": "ecgs/31.png",
   "superclass": "NORM",
   "diagnoses": [
-   "B1",
-   "B8"
+   "A1",
+   "A7"
   ],
   "age": 24.0,
   "sex": 1
@@ -292,8 +290,8 @@
   "image": "ecgs/32.png",
   "superclass": "CD",
   "diagnoses": [
-   "B66",
-   "B8"
+   "A46",
+   "A7"
   ],
   "age": 18.0,
   "sex": 0
@@ -303,8 +301,8 @@
   "image": "ecgs/33.png",
   "superclass": "NORM",
   "diagnoses": [
-   "B1",
-   "B8"
+   "A1",
+   "A7"
   ],
   "age": 49.0,
   "sex": 1
@@ -314,8 +312,8 @@
   "image": "ecgs/35.png",
   "superclass": "NORM",
   "diagnoses": [
-   "B1",
-   "B8"
+   "A1",
+   "A7"
   ],
   "age": 20.0,
   "sex": 0
@@ -325,10 +323,9 @@
   "image": "ecgs/39.png",
   "superclass": "STTC",
   "diagnoses": [
-   "B8",
-   "B87",
-   "B95",
-   "B97"
+   "A63",
+   "A68",
+   "A7"
   ],
   "age": 56.0,
   "sex": 0
@@ -338,8 +335,8 @@
   "image": "ecgs/41.png",
   "superclass": "CD",
   "diagnoses": [
-   "B65",
-   "B8"
+   "A45",
+   "A7"
   ],
   "age": 42.0,
   "sex": 0
@@ -349,9 +346,9 @@
   "image": "ecgs/45.png",
   "superclass": "CD",
   "diagnoses": [
-   "B4",
-   "B63",
-   "B8"
+   "A44",
+   "A5",
+   "A7"
   ],
   "age": 51.0,
   "sex": 0
@@ -361,8 +358,8 @@
   "image": "ecgs/48.png",
   "superclass": "STTC",
   "diagnoses": [
-   "B8",
-   "B87"
+   "A63",
+   "A7"
   ],
   "age": 23.0,
   "sex": 1
@@ -372,8 +369,8 @@
   "image": "ecgs/49.png",
   "superclass": "CD",
   "diagnoses": [
-   "B69",
-   "B8"
+   "A50",
+   "A7"
   ],
   "age": 23.0,
   "sex": 0
@@ -383,8 +380,8 @@
   "image": "ecgs/50.png",
   "superclass": "CD",
   "diagnoses": [
-   "B69",
-   "B8"
+   "A50",
+   "A7"
   ],
   "age": 59.0,
   "sex": 1
@@ -394,8 +391,8 @@
   "image": "ecgs/52.png",
   "superclass": "CD",
   "diagnoses": [
-   "B63",
-   "B8"
+   "A44",
+   "A7"
   ],
   "age": 35.0,
   "sex": 0
@@ -405,8 +402,8 @@
   "image": "ecgs/54.png",
   "superclass": "STTC",
   "diagnoses": [
-   "B8",
-   "B87"
+   "A63",
+   "A7"
   ],
   "age": 55.0,
   "sex": 0
@@ -416,8 +413,8 @@
   "image": "ecgs/65.png",
   "superclass": "CD",
   "diagnoses": [
-   "B63",
-   "B8"
+   "A44",
+   "A7"
   ],
   "age": 62.0,
   "sex": 0
@@ -427,9 +424,9 @@
   "image": "ecgs/77.png",
   "superclass": "CD",
   "diagnoses": [
-   "B63",
-   "B73",
-   "B8"
+   "A44",
+   "A53",
+   "A7"
   ],
   "age": 43.0,
   "sex": 0
@@ -439,9 +436,9 @@
   "image": "ecgs/87.png",
   "superclass": "STTC",
   "diagnoses": [
-   "B63",
-   "B8",
-   "B87"
+   "A44",
+   "A63",
+   "A7"
   ],
   "age": 19.0,
   "sex": 0
@@ -451,8 +448,8 @@
   "image": "ecgs/96.png",
   "superclass": "HYP",
   "diagnoses": [
-   "B59",
-   "B8"
+   "A40",
+   "A7"
   ],
   "age": 31.0,
   "sex": 0
@@ -462,9 +459,9 @@
   "image": "ecgs/102.png",
   "superclass": "CD",
   "diagnoses": [
-   "B40",
-   "B88",
-   "B9"
+   "A28",
+   "A64",
+   "A7"
   ],
   "age": 64.0,
   "sex": 0
@@ -474,8 +471,8 @@
   "image": "ecgs/103.png",
   "superclass": "CD",
   "diagnoses": [
-   "B12",
-   "B65"
+   "A10",
+   "A45"
   ],
   "age": 39.0,
   "sex": 0
@@ -485,8 +482,8 @@
   "image": "ecgs/116.png",
   "superclass": "STTC",
   "diagnoses": [
-   "B8",
-   "B87"
+   "A63",
+   "A7"
   ],
   "age": 49.0,
   "sex": 1
@@ -496,8 +493,8 @@
   "image": "ecgs/127.png",
   "superclass": "STTC",
   "diagnoses": [
-   "B8",
-   "B87"
+   "A63",
+   "A7"
   ],
   "age": 22.0,
   "sex": 1
@@ -507,8 +504,8 @@
   "image": "ecgs/128.png",
   "superclass": "STTC",
   "diagnoses": [
-   "B8",
-   "B87"
+   "A63",
+   "A7"
   ],
   "age": 33.0,
   "sex": 0
@@ -518,8 +515,8 @@
   "image": "ecgs/133.png",
   "superclass": "STTC",
   "diagnoses": [
-   "B8",
-   "B87"
+   "A63",
+   "A7"
   ],
   "age": 51.0,
   "sex": 0
@@ -529,8 +526,8 @@
   "image": "ecgs/134.png",
   "superclass": "STTC",
   "diagnoses": [
-   "B8",
-   "B87"
+   "A63",
+   "A7"
   ],
   "age": 68.0,
   "sex": 0
@@ -540,8 +537,8 @@
   "image": "ecgs/135.png",
   "superclass": "STTC",
   "diagnoses": [
-   "B8",
-   "B88"
+   "A64",
+   "A7"
   ],
   "age": 67.0,
   "sex": 1
@@ -551,8 +548,8 @@
   "image": "ecgs/138.png",
   "superclass": "HYP",
   "diagnoses": [
-   "B59",
-   "B8"
+   "A40",
+   "A7"
   ],
   "age": 74.0,
   "sex": 1
@@ -562,9 +559,9 @@
   "image": "ecgs/146.png",
   "superclass": "STTC",
   "diagnoses": [
-   "B59",
-   "B8",
-   "B88"
+   "A40",
+   "A64",
+   "A7"
   ],
   "age": 45.0,
   "sex": 0
@@ -574,8 +571,8 @@
   "image": "ecgs/148.png",
   "superclass": "STTC",
   "diagnoses": [
-   "B8",
-   "B87"
+   "A63",
+   "A7"
   ],
   "age": 81.0,
   "sex": 1
@@ -585,9 +582,9 @@
   "image": "ecgs/152.png",
   "superclass": "STTC",
   "diagnoses": [
-   "B77",
-   "B8",
-   "B88"
+   "A55",
+   "A64",
+   "A7"
   ],
   "age": 70.0,
   "sex": 1
@@ -597,8 +594,8 @@
   "image": "ecgs/154.png",
   "superclass": "CD",
   "diagnoses": [
-   "B63",
-   "B8"
+   "A44",
+   "A7"
   ],
   "age": 59.0,
   "sex": 1
@@ -608,8 +605,8 @@
   "image": "ecgs/157.png",
   "superclass": "CD",
   "diagnoses": [
-   "B65",
-   "B8"
+   "A45",
+   "A7"
   ],
   "age": 74.0,
   "sex": 1
@@ -619,8 +616,8 @@
   "image": "ecgs/160.png",
   "superclass": "STTC",
   "diagnoses": [
-   "B8",
-   "B87"
+   "A63",
+   "A7"
   ],
   "age": 68.0,
   "sex": 1
@@ -630,11 +627,11 @@
   "image": "ecgs/162.png",
   "superclass": "CD",
   "diagnoses": [
-   "B59",
-   "B65",
-   "B76",
-   "B8",
-   "B88"
+   "A40",
+   "A45",
+   "A54",
+   "A64",
+   "A7"
   ],
   "age": 85.0,
   "sex": 1
@@ -644,8 +641,8 @@
   "image": "ecgs/164.png",
   "superclass": "STTC",
   "diagnoses": [
-   "B8",
-   "B88"
+   "A64",
+   "A7"
   ],
   "age": 26.0,
   "sex": 1
@@ -655,8 +652,8 @@
   "image": "ecgs/167.png",
   "superclass": "STTC",
   "diagnoses": [
-   "B8",
-   "B88"
+   "A64",
+   "A7"
   ],
   "age": 54.0,
   "sex": 0
@@ -666,8 +663,8 @@
   "image": "ecgs/169.png",
   "superclass": "CD",
   "diagnoses": [
-   "B63",
-   "B8"
+   "A44",
+   "A7"
   ],
   "age": 68.0,
   "sex": 0
@@ -677,8 +674,8 @@
   "image": "ecgs/170.png",
   "superclass": "STTC",
   "diagnoses": [
-   "B8",
-   "B87"
+   "A63",
+   "A7"
   ],
   "age": 77.0,
   "sex": 1
@@ -688,8 +685,8 @@
   "image": "ecgs/171.png",
   "superclass": "STTC",
   "diagnoses": [
-   "B8",
-   "B88"
+   "A64",
+   "A7"
   ],
   "age": 62.0,
   "sex": 0
@@ -699,8 +696,8 @@
   "image": "ecgs/177.png",
   "superclass": "MI",
   "diagnoses": [
-   "B75",
-   "B8"
+   "A53",
+   "A7"
   ],
   "age": 73.0,
   "sex": 0
@@ -710,8 +707,8 @@
   "image": "ecgs/180.png",
   "superclass": "CD",
   "diagnoses": [
-   "B68",
-   "B8"
+   "A47",
+   "A7"
   ],
   "age": 81.0,
   "sex": 1
@@ -721,8 +718,8 @@
   "image": "ecgs/186.png",
   "superclass": "STTC",
   "diagnoses": [
-   "B8",
-   "B88"
+   "A64",
+   "A7"
   ],
   "age": 60.0,
   "sex": 1
@@ -732,8 +729,8 @@
   "image": "ecgs/188.png",
   "superclass": "CD",
   "diagnoses": [
-   "B63",
-   "B8"
+   "A44",
+   "A7"
   ],
   "age": 67.0,
   "sex": 0
@@ -743,8 +740,8 @@
   "image": "ecgs/192.png",
   "superclass": "CD",
   "diagnoses": [
-   "B63",
-   "B8"
+   "A44",
+   "A7"
   ],
   "age": 34.0,
   "sex": 0
@@ -754,8 +751,8 @@
   "image": "ecgs/195.png",
   "superclass": "CD",
   "diagnoses": [
-   "B64",
-   "B8"
+   "A43",
+   "A7"
   ],
   "age": 51.0,
   "sex": 0
@@ -765,8 +762,8 @@
   "image": "ecgs/210.png",
   "superclass": "MI",
   "diagnoses": [
-   "B79",
-   "B8"
+   "A57",
+   "A7"
   ],
   "age": 58.0,
   "sex": 0
@@ -776,8 +773,8 @@
   "image": "ecgs/217.png",
   "superclass": "STTC",
   "diagnoses": [
-   "B8",
-   "B87"
+   "A63",
+   "A7"
   ],
   "age": 78.0,
   "sex": 1
@@ -787,8 +784,8 @@
   "image": "ecgs/220.png",
   "superclass": "CD",
   "diagnoses": [
-   "B65",
-   "B8"
+   "A45",
+   "A7"
   ],
   "age": 46.0,
   "sex": 1
@@ -798,8 +795,8 @@
   "image": "ecgs/226.png",
   "superclass": "CD",
   "diagnoses": [
-   "B65",
-   "B8"
+   "A45",
+   "A7"
   ],
   "age": 83.0,
   "sex": 1
@@ -809,8 +806,8 @@
   "image": "ecgs/238.png",
   "superclass": "CD",
   "diagnoses": [
-   "B65",
-   "B8"
+   "A45",
+   "A7"
   ],
   "age": 69.0,
   "sex": 0
@@ -820,8 +817,8 @@
   "image": "ecgs/255.png",
   "superclass": "CD",
   "diagnoses": [
-   "B63",
-   "B8"
+   "A44",
+   "A7"
   ],
   "age": 300.0,
   "sex": 1
@@ -831,8 +828,8 @@
   "image": "ecgs/256.png",
   "superclass": "CD",
   "diagnoses": [
-   "B68",
-   "B8"
+   "A47",
+   "A7"
   ],
   "age": 300.0,
   "sex": 1
@@ -842,8 +839,8 @@
   "image": "ecgs/259.png",
   "superclass": "STTC",
   "diagnoses": [
-   "B8",
-   "B88"
+   "A64",
+   "A7"
   ],
   "age": 63.0,
   "sex": 1
@@ -853,8 +850,8 @@
   "image": "ecgs/276.png",
   "superclass": "STTC",
   "diagnoses": [
-   "B8",
-   "B87"
+   "A63",
+   "A7"
   ],
   "age": 76.0,
   "sex": 1
@@ -864,8 +861,8 @@
   "image": "ecgs/279.png",
   "superclass": "CD",
   "diagnoses": [
-   "B68",
-   "B8"
+   "A47",
+   "A7"
   ],
   "age": 300.0,
   "sex": 0
@@ -875,8 +872,8 @@
   "image": "ecgs/285.png",
   "superclass": "CD",
   "diagnoses": [
-   "B65",
-   "B8"
+   "A45",
+   "A7"
   ],
   "age": 70.0,
   "sex": 0
@@ -886,8 +883,8 @@
   "image": "ecgs/286.png",
   "superclass": "CD",
   "diagnoses": [
-   "B68",
-   "B8"
+   "A47",
+   "A7"
   ],
   "age": 81.0,
   "sex": 1
@@ -897,8 +894,8 @@
   "image": "ecgs/290.png",
   "superclass": "MI",
   "diagnoses": [
-   "B8",
-   "B80"
+   "A58",
+   "A7"
   ],
   "age": 73.0,
   "sex": 0
@@ -908,8 +905,8 @@
   "image": "ecgs/295.png",
   "superclass": "STTC",
   "diagnoses": [
-   "B8",
-   "B87"
+   "A63",
+   "A7"
   ],
   "age": 64.0,
   "sex": 1
@@ -919,8 +916,8 @@
   "image": "ecgs/306.png",
   "superclass": "STTC",
   "diagnoses": [
-   "B8",
-   "B87"
+   "A63",
+   "A7"
   ],
   "age": 61.0,
   "sex": 1
@@ -930,8 +927,8 @@
   "image": "ecgs/320.png",
   "superclass": "STTC",
   "diagnoses": [
-   "B8",
-   "B95"
+   "A68",
+   "A7"
   ],
   "age": 79.0,
   "sex": 0
@@ -941,8 +938,8 @@
   "image": "ecgs/325.png",
   "superclass": "MI",
   "diagnoses": [
-   "B8",
-   "B80"
+   "A58",
+   "A7"
   ],
   "age": 72.0,
   "sex": 0
@@ -952,8 +949,8 @@
   "image": "ecgs/326.png",
   "superclass": "STTC",
   "diagnoses": [
-   "B8",
-   "B87"
+   "A63",
+   "A7"
   ],
   "age": 64.0,
   "sex": 1
@@ -963,8 +960,8 @@
   "image": "ecgs/328.png",
   "superclass": "STTC",
   "diagnoses": [
-   "B8",
-   "B87"
+   "A63",
+   "A7"
   ],
   "age": 69.0,
   "sex": 1
@@ -974,8 +971,8 @@
   "image": "ecgs/331.png",
   "superclass": "CD",
   "diagnoses": [
-   "B65",
-   "B8"
+   "A45",
+   "A7"
   ],
   "age": 78.0,
   "sex": 1
@@ -985,8 +982,8 @@
   "image": "ecgs/338.png",
   "superclass": "CD",
   "diagnoses": [
-   "B68",
-   "B8"
+   "A47",
+   "A7"
   ],
   "age": 69.0,
   "sex": 1
@@ -996,8 +993,8 @@
   "image": "ecgs/348.png",
   "superclass": "CD",
   "diagnoses": [
-   "B65",
-   "B8"
+   "A45",
+   "A7"
   ],
   "age": 83.0,
   "sex": 1
@@ -1007,8 +1004,8 @@
   "image": "ecgs/350.png",
   "superclass": "CD",
   "diagnoses": [
-   "B65",
-   "B8"
+   "A45",
+   "A7"
   ],
   "age": 80.0,
   "sex": 1
@@ -1018,8 +1015,8 @@
   "image": "ecgs/453.png",
   "superclass": "MI",
   "diagnoses": [
-   "B79",
-   "B8"
+   "A57",
+   "A7"
   ],
   "age": 59.0,
   "sex": 0
@@ -1029,8 +1026,8 @@
   "image": "ecgs/492.png",
   "superclass": "MI",
   "diagnoses": [
-   "B76",
-   "B8"
+   "A54",
+   "A7"
   ],
   "age": 79.0,
   "sex": 1
@@ -1040,9 +1037,9 @@
   "image": "ecgs/514.png",
   "superclass": "MI",
   "diagnoses": [
-   "B77",
-   "B79",
-   "B8"
+   "A55",
+   "A57",
+   "A7"
   ],
   "age": 61.0,
   "sex": 1
@@ -1052,8 +1049,8 @@
   "image": "ecgs/518.png",
   "superclass": "MI",
   "diagnoses": [
-   "B75",
-   "B8"
+   "A53",
+   "A7"
   ],
   "age": 76.0,
   "sex": 0
@@ -1063,8 +1060,8 @@
   "image": "ecgs/526.png",
   "superclass": "MI",
   "diagnoses": [
-   "B75",
-   "B8"
+   "A53",
+   "A7"
   ],
   "age": 69.0,
   "sex": 0
@@ -1074,8 +1071,8 @@
   "image": "ecgs/532.png",
   "superclass": "MI",
   "diagnoses": [
-   "B79",
-   "B8"
+   "A57",
+   "A7"
   ],
   "age": 73.0,
   "sex": 1
@@ -1085,8 +1082,8 @@
   "image": "ecgs/542.png",
   "superclass": "HYP",
   "diagnoses": [
-   "B59",
-   "B8"
+   "A40",
+   "A7"
   ],
   "age": 43.0,
   "sex": 0
@@ -1096,8 +1093,8 @@
   "image": "ecgs/567.png",
   "superclass": "MI",
   "diagnoses": [
-   "B79",
-   "B8"
+   "A57",
+   "A7"
   ],
   "age": 77.0,
   "sex": 1
@@ -1107,8 +1104,8 @@
   "image": "ecgs/579.png",
   "superclass": "MI",
   "diagnoses": [
-   "B79",
-   "B8"
+   "A57",
+   "A7"
   ],
   "age": 79.0,
   "sex": 1
@@ -1118,8 +1115,8 @@
   "image": "ecgs/599.png",
   "superclass": "MI",
   "diagnoses": [
-   "B76",
-   "B8"
+   "A54",
+   "A7"
   ],
   "age": 73.0,
   "sex": 1
@@ -1129,8 +1126,8 @@
   "image": "ecgs/601.png",
   "superclass": "MI",
   "diagnoses": [
-   "B8",
-   "B80"
+   "A58",
+   "A7"
   ],
   "age": 77.0,
   "sex": 1
@@ -1140,8 +1137,8 @@
   "image": "ecgs/661.png",
   "superclass": "MI",
   "diagnoses": [
-   "B8",
-   "B80"
+   "A58",
+   "A7"
   ],
   "age": 56.0,
   "sex": 0
@@ -1151,9 +1148,9 @@
   "image": "ecgs/827.png",
   "superclass": "MI",
   "diagnoses": [
-   "B77",
-   "B79",
-   "B8"
+   "A55",
+   "A57",
+   "A7"
   ],
   "age": 59.0,
   "sex": 0
@@ -1163,8 +1160,8 @@
   "image": "ecgs/855.png",
   "superclass": "HYP",
   "diagnoses": [
-   "B12",
-   "B59"
+   "A10",
+   "A40"
   ],
   "age": 88.0,
   "sex": 1
@@ -1174,8 +1171,8 @@
   "image": "ecgs/912.png",
   "superclass": "MI",
   "diagnoses": [
-   "B8",
-   "B84"
+   "A65",
+   "A7"
   ],
   "age": 76.0,
   "sex": 0
@@ -1185,8 +1182,8 @@
   "image": "ecgs/914.png",
   "superclass": "MI",
   "diagnoses": [
-   "B71",
-   "B8"
+   "A51",
+   "A7"
   ],
   "age": 68.0,
   "sex": 0
@@ -1196,9 +1193,9 @@
   "image": "ecgs/947.png",
   "superclass": "MI",
   "diagnoses": [
-   "B77",
-   "B79",
-   "B8"
+   "A55",
+   "A57",
+   "A7"
   ],
   "age": 71.0,
   "sex": 1
@@ -1208,10 +1205,10 @@
   "image": "ecgs/1081.png",
   "superclass": "MI",
   "diagnoses": [
-   "B77",
-   "B79",
-   "B8",
-   "B81"
+   "A55",
+   "A57",
+   "A59",
+   "A7"
   ],
   "age": 82.0,
   "sex": 1
@@ -1221,8 +1218,8 @@
   "image": "ecgs/1198.png",
   "superclass": "HYP",
   "diagnoses": [
-   "B59",
-   "B8"
+   "A40",
+   "A7"
   ],
   "age": 74.0,
   "sex": 1
@@ -1232,8 +1229,8 @@
   "image": "ecgs/1211.png",
   "superclass": "HYP",
   "diagnoses": [
-   "B59",
-   "B8"
+   "A40",
+   "A7"
   ],
   "age": 38.0,
   "sex": 0
@@ -1243,8 +1240,8 @@
   "image": "ecgs/1227.png",
   "superclass": "MI",
   "diagnoses": [
-   "B8",
-   "B80"
+   "A58",
+   "A7"
   ],
   "age": 40.0,
   "sex": 0
@@ -1254,8 +1251,8 @@
   "image": "ecgs/1228.png",
   "superclass": "HYP",
   "diagnoses": [
-   "B4",
-   "B8"
+   "A5",
+   "A7"
   ],
   "age": 78.0,
   "sex": 0
@@ -1265,8 +1262,8 @@
   "image": "ecgs/1275.png",
   "superclass": "MI",
   "diagnoses": [
-   "B75",
-   "B8"
+   "A53",
+   "A7"
   ],
   "age": 79.0,
   "sex": 0
@@ -1276,8 +1273,8 @@
   "image": "ecgs/1278.png",
   "superclass": "MI",
   "diagnoses": [
-   "B75",
-   "B8"
+   "A53",
+   "A7"
   ],
   "age": 33.0,
   "sex": 1
@@ -1287,8 +1284,8 @@
   "image": "ecgs/1324.png",
   "superclass": "MI",
   "diagnoses": [
-   "B76",
-   "B8"
+   "A54",
+   "A7"
   ],
   "age": 82.0,
   "sex": 1
@@ -1298,8 +1295,8 @@
   "image": "ecgs/1370.png",
   "superclass": "HYP",
   "diagnoses": [
-   "B59",
-   "B8"
+   "A40",
+   "A7"
   ],
   "age": 27.0,
   "sex": 1
@@ -1309,8 +1306,8 @@
   "image": "ecgs/1385.png",
   "superclass": "HYP",
   "diagnoses": [
-   "B59",
-   "B8"
+   "A40",
+   "A7"
   ],
   "age": 78.0,
   "sex": 0
@@ -1320,8 +1317,8 @@
   "image": "ecgs/1451.png",
   "superclass": "HYP",
   "diagnoses": [
-   "B59",
-   "B8"
+   "A40",
+   "A7"
   ],
   "age": 69.0,
   "sex": 1
@@ -1331,8 +1328,8 @@
   "image": "ecgs/1670.png",
   "superclass": "HYP",
   "diagnoses": [
-   "B4",
-   "B8"
+   "A5",
+   "A7"
   ],
   "age": 45.0,
   "sex": 1
@@ -1342,8 +1339,8 @@
   "image": "ecgs/1785.png",
   "superclass": "HYP",
   "diagnoses": [
-   "B4",
-   "B8"
+   "A5",
+   "A7"
   ],
   "age": 81.0,
   "sex": 0
@@ -1353,8 +1350,8 @@
   "image": "ecgs/1851.png",
   "superclass": "HYP",
   "diagnoses": [
-   "B59",
-   "B8"
+   "A40",
+   "A7"
   ],
   "age": 79.0,
   "sex": 1
@@ -1364,8 +1361,8 @@
   "image": "ecgs/1996.png",
   "superclass": "HYP",
   "diagnoses": [
-   "B59",
-   "B8"
+   "A40",
+   "A7"
   ],
   "age": 85.0,
   "sex": 1
@@ -1375,8 +1372,8 @@
   "image": "ecgs/2076.png",
   "superclass": "HYP",
   "diagnoses": [
-   "B59",
-   "B8"
+   "A40",
+   "A7"
   ],
   "age": 49.0,
   "sex": 0
@@ -1386,8 +1383,8 @@
   "image": "ecgs/2175.png",
   "superclass": "HYP",
   "diagnoses": [
-   "B59",
-   "B8"
+   "A40",
+   "A7"
   ],
   "age": 62.0,
   "sex": 0
@@ -1397,8 +1394,8 @@
   "image": "ecgs/2289.png",
   "superclass": "HYP",
   "diagnoses": [
-   "B59",
-   "B8"
+   "A40",
+   "A7"
   ],
   "age": 61.0,
   "sex": 0
@@ -1408,8 +1405,8 @@
   "image": "ecgs/2415.png",
   "superclass": "HYP",
   "diagnoses": [
-   "B59",
-   "B8"
+   "A40",
+   "A7"
   ],
   "age": 59.0,
   "sex": 1
@@ -1419,8 +1416,8 @@
   "image": "ecgs/2417.png",
   "superclass": "HYP",
   "diagnoses": [
-   "B61",
-   "B8"
+   "A41",
+   "A7"
   ],
   "age": 78.0,
   "sex": 1
@@ -1430,8 +1427,8 @@
   "image": "ecgs/2494.png",
   "superclass": "HYP",
   "diagnoses": [
-   "B11",
-   "B59"
+   "A40",
+   "A9"
   ],
   "age": 30.0,
   "sex": 0
@@ -1441,8 +1438,8 @@
   "image": "ecgs/2706.png",
   "superclass": "HYP",
   "diagnoses": [
-   "B59",
-   "B8"
+   "A40",
+   "A7"
   ],
   "age": 64.0,
   "sex": 0
@@ -1452,8 +1449,8 @@
   "image": "ecgs/2858.png",
   "superclass": "HYP",
   "diagnoses": [
-   "B59",
-   "B8"
+   "A40",
+   "A7"
   ],
   "age": 51.0,
   "sex": 0
@@ -1463,8 +1460,8 @@
   "image": "ecgs/2911.png",
   "superclass": "HYP",
   "diagnoses": [
-   "B59",
-   "B8"
+   "A40",
+   "A7"
   ],
   "age": 40.0,
   "sex": 0
