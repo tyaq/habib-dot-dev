@@ -1,0 +1,811 @@
+{
+ "version": 3,
+ "name": "ABIM Cardiovascular Disease Certification Examination - ECG answer options (sample cases, May 2026)",
+ "source": "ABIM Cardiovascular Disease Certification Examination, Electrocardiograms and Imaging Studies, Sample Cases (May 2026) - https://www.abim.org/media/uq5auwyn/cvd-sample-cases.pdf",
+ "weights_provisional": true,
+ "weights_note": "ABIM does not publish per-item point values. Weights are provisional (1-4 by clinical importance) and will be refined when the user supplies the sources mapping.",
+ "negative_points_per_overcode": 1,
+ "diagnoses": [
+  {
+   "code": "A1",
+   "board_number": 1,
+   "label": "Normal ECG",
+   "superclass": "General Features and P Wave Abnormalities",
+   "subclass": "General Features",
+   "weight": 2,
+   "category": "board"
+  },
+  {
+   "code": "A2",
+   "board_number": 2,
+   "label": "Normal variant",
+   "superclass": "General Features and P Wave Abnormalities",
+   "subclass": "General Features",
+   "weight": 1,
+   "category": "board"
+  },
+  {
+   "code": "A3",
+   "board_number": 3,
+   "label": "Incorrect electrode placement",
+   "superclass": "General Features and P Wave Abnormalities",
+   "subclass": "General Features",
+   "weight": 2,
+   "category": "board"
+  },
+  {
+   "code": "A4",
+   "board_number": 4,
+   "label": "Artifact",
+   "superclass": "General Features and P Wave Abnormalities",
+   "subclass": "General Features",
+   "weight": 1,
+   "category": "board"
+  },
+  {
+   "code": "A5",
+   "board_number": 5,
+   "label": "Right atrial abnormality/enlargement",
+   "superclass": "General Features and P Wave Abnormalities",
+   "subclass": "P Wave Abnormalities",
+   "weight": 2,
+   "category": "board"
+  },
+  {
+   "code": "A6",
+   "board_number": 6,
+   "label": "Left atrial abnormality/enlargement",
+   "superclass": "General Features and P Wave Abnormalities",
+   "subclass": "P Wave Abnormalities",
+   "weight": 2,
+   "category": "board"
+  },
+  {
+   "code": "A7",
+   "board_number": 7,
+   "label": "Sinus rhythm",
+   "superclass": "Rhythms",
+   "subclass": "Atrial Rhythms",
+   "weight": 2,
+   "category": "board"
+  },
+  {
+   "code": "A8",
+   "board_number": 8,
+   "label": "Sinus arrhythmia",
+   "superclass": "Rhythms",
+   "subclass": "Atrial Rhythms",
+   "weight": 2,
+   "category": "board"
+  },
+  {
+   "code": "A9",
+   "board_number": 9,
+   "label": "Sinus bradycardia (<60)",
+   "superclass": "Rhythms",
+   "subclass": "Atrial Rhythms",
+   "weight": 2,
+   "category": "board"
+  },
+  {
+   "code": "A10",
+   "board_number": 10,
+   "label": "Sinus tachycardia (>100)",
+   "superclass": "Rhythms",
+   "subclass": "Atrial Rhythms",
+   "weight": 2,
+   "category": "board"
+  },
+  {
+   "code": "A11",
+   "board_number": 11,
+   "label": "Sinus pause or arrest",
+   "superclass": "Rhythms",
+   "subclass": "Atrial Rhythms",
+   "weight": 3,
+   "category": "board"
+  },
+  {
+   "code": "A12",
+   "board_number": 12,
+   "label": "Sinoatrial exit block",
+   "superclass": "Rhythms",
+   "subclass": "Atrial Rhythms",
+   "weight": 3,
+   "category": "board"
+  },
+  {
+   "code": "A13",
+   "board_number": 13,
+   "label": "Atrial premature complexes",
+   "superclass": "Rhythms",
+   "subclass": "Atrial Rhythms",
+   "weight": 2,
+   "category": "board"
+  },
+  {
+   "code": "A14",
+   "board_number": 14,
+   "label": "Atrial tachycardia",
+   "superclass": "Rhythms",
+   "subclass": "Atrial Rhythms",
+   "weight": 3,
+   "category": "board"
+  },
+  {
+   "code": "A15",
+   "board_number": 15,
+   "label": "Atrial tachycardia, multifocal",
+   "superclass": "Rhythms",
+   "subclass": "Atrial Rhythms",
+   "weight": 3,
+   "category": "board"
+  },
+  {
+   "code": "A16",
+   "board_number": 16,
+   "label": "Supraventricular tachycardia",
+   "superclass": "Rhythms",
+   "subclass": "Atrial Rhythms",
+   "weight": 3,
+   "category": "board"
+  },
+  {
+   "code": "A17",
+   "board_number": 17,
+   "label": "Atrial flutter",
+   "superclass": "Rhythms",
+   "subclass": "Atrial Rhythms",
+   "weight": 3,
+   "category": "board"
+  },
+  {
+   "code": "A18",
+   "board_number": 18,
+   "label": "Atrial fibrillation",
+   "superclass": "Rhythms",
+   "subclass": "Atrial Rhythms",
+   "weight": 3,
+   "category": "board"
+  },
+  {
+   "code": "A19",
+   "board_number": 19,
+   "label": "AV junctional premature complexes",
+   "superclass": "Rhythms",
+   "subclass": "AV Junctional Rhythms",
+   "weight": 2,
+   "category": "board"
+  },
+  {
+   "code": "A20",
+   "board_number": 20,
+   "label": "AV junctional escape complexes",
+   "superclass": "Rhythms",
+   "subclass": "AV Junctional Rhythms",
+   "weight": 2,
+   "category": "board"
+  },
+  {
+   "code": "A21",
+   "board_number": 21,
+   "label": "AV junctional rhythm/tachycardia",
+   "superclass": "Rhythms",
+   "subclass": "AV Junctional Rhythms",
+   "weight": 3,
+   "category": "board"
+  },
+  {
+   "code": "A22",
+   "board_number": 22,
+   "label": "Ventricular premature complex(es)",
+   "superclass": "Rhythms",
+   "subclass": "Ventricular Rhythms",
+   "weight": 2,
+   "category": "board"
+  },
+  {
+   "code": "A23",
+   "board_number": 23,
+   "label": "Ventricular parasystole",
+   "superclass": "Rhythms",
+   "subclass": "Ventricular Rhythms",
+   "weight": 2,
+   "category": "board"
+  },
+  {
+   "code": "A24",
+   "board_number": 24,
+   "label": "Ventricular tachycardia (3 or more consecutive complexes)",
+   "superclass": "Rhythms",
+   "subclass": "Ventricular Rhythms",
+   "weight": 4,
+   "category": "board"
+  },
+  {
+   "code": "A25",
+   "board_number": 25,
+   "label": "Accelerated idioventricular rhythm",
+   "superclass": "Rhythms",
+   "subclass": "Ventricular Rhythms",
+   "weight": 3,
+   "category": "board"
+  },
+  {
+   "code": "A26",
+   "board_number": 26,
+   "label": "Ventricular escape complexes or rhythm",
+   "superclass": "Rhythms",
+   "subclass": "Ventricular Rhythms",
+   "weight": 3,
+   "category": "board"
+  },
+  {
+   "code": "A27",
+   "board_number": 27,
+   "label": "Ventricular fibrillation",
+   "superclass": "Rhythms",
+   "subclass": "Ventricular Rhythms",
+   "weight": 4,
+   "category": "board"
+  },
+  {
+   "code": "A28",
+   "board_number": 28,
+   "label": "AV block, 1\u00b0",
+   "superclass": "AV Conduction",
+   "subclass": null,
+   "weight": 3,
+   "category": "board"
+  },
+  {
+   "code": "A29",
+   "board_number": 29,
+   "label": "AV block, 2\u00b0 - Mobitz type I (Wenckebach)",
+   "superclass": "AV Conduction",
+   "subclass": null,
+   "weight": 3,
+   "category": "board"
+  },
+  {
+   "code": "A30",
+   "board_number": 30,
+   "label": "AV block, 2\u00b0 - Mobitz type II",
+   "superclass": "AV Conduction",
+   "subclass": null,
+   "weight": 3,
+   "category": "board"
+  },
+  {
+   "code": "A31",
+   "board_number": 31,
+   "label": "AV block, 2:1",
+   "superclass": "AV Conduction",
+   "subclass": null,
+   "weight": 3,
+   "category": "board"
+  },
+  {
+   "code": "A32",
+   "board_number": 32,
+   "label": "AV block, 3\u00b0",
+   "superclass": "AV Conduction",
+   "subclass": null,
+   "weight": 4,
+   "category": "board"
+  },
+  {
+   "code": "A33",
+   "board_number": 33,
+   "label": "Wolff-Parkinson-White pattern",
+   "superclass": "AV Conduction",
+   "subclass": null,
+   "weight": 4,
+   "category": "board"
+  },
+  {
+   "code": "A34",
+   "board_number": 34,
+   "label": "AV dissociation",
+   "superclass": "AV Conduction",
+   "subclass": null,
+   "weight": 3,
+   "category": "board"
+  },
+  {
+   "code": "A35",
+   "board_number": 35,
+   "label": "Low voltage, limb leads",
+   "superclass": "Voltage or Axis/Hypertrophy",
+   "subclass": "Abnormal QRS Voltage or Axis",
+   "weight": 2,
+   "category": "board"
+  },
+  {
+   "code": "A36",
+   "board_number": 36,
+   "label": "Low voltage, precordial leads",
+   "superclass": "Voltage or Axis/Hypertrophy",
+   "subclass": "Abnormal QRS Voltage or Axis",
+   "weight": 2,
+   "category": "board"
+  },
+  {
+   "code": "A37",
+   "board_number": 37,
+   "label": "Left axis deviation (> -30\u00b0)",
+   "superclass": "Voltage or Axis/Hypertrophy",
+   "subclass": "Abnormal QRS Voltage or Axis",
+   "weight": 2,
+   "category": "board"
+  },
+  {
+   "code": "A38",
+   "board_number": 38,
+   "label": "Right axis deviation (> +100\u00b0)",
+   "superclass": "Voltage or Axis/Hypertrophy",
+   "subclass": "Abnormal QRS Voltage or Axis",
+   "weight": 2,
+   "category": "board"
+  },
+  {
+   "code": "A39",
+   "board_number": 39,
+   "label": "Electrical alternans",
+   "superclass": "Voltage or Axis/Hypertrophy",
+   "subclass": "Abnormal QRS Voltage or Axis",
+   "weight": 3,
+   "category": "board"
+  },
+  {
+   "code": "A40",
+   "board_number": 40,
+   "label": "Left ventricular hypertrophy",
+   "superclass": "Voltage or Axis/Hypertrophy",
+   "subclass": "Ventricular Hypertrophy",
+   "weight": 3,
+   "category": "board"
+  },
+  {
+   "code": "A41",
+   "board_number": 41,
+   "label": "Right ventricular hypertrophy",
+   "superclass": "Voltage or Axis/Hypertrophy",
+   "subclass": "Ventricular Hypertrophy",
+   "weight": 3,
+   "category": "board"
+  },
+  {
+   "code": "A42",
+   "board_number": 42,
+   "label": "Combined ventricular hypertrophy",
+   "superclass": "Voltage or Axis/Hypertrophy",
+   "subclass": "Ventricular Hypertrophy",
+   "weight": 3,
+   "category": "board"
+  },
+  {
+   "code": "A43",
+   "board_number": 43,
+   "label": "RBBB, complete",
+   "superclass": "Intraventricular Conduction",
+   "subclass": null,
+   "weight": 3,
+   "category": "board"
+  },
+  {
+   "code": "A44",
+   "board_number": 44,
+   "label": "RBBB, incomplete",
+   "superclass": "Intraventricular Conduction",
+   "subclass": null,
+   "weight": 2,
+   "category": "board"
+  },
+  {
+   "code": "A45",
+   "board_number": 45,
+   "label": "Left anterior fascicular block",
+   "superclass": "Intraventricular Conduction",
+   "subclass": null,
+   "weight": 3,
+   "category": "board"
+  },
+  {
+   "code": "A46",
+   "board_number": 46,
+   "label": "Left posterior fascicular block",
+   "superclass": "Intraventricular Conduction",
+   "subclass": null,
+   "weight": 3,
+   "category": "board"
+  },
+  {
+   "code": "A47",
+   "board_number": 47,
+   "label": "LBBB, complete",
+   "superclass": "Intraventricular Conduction",
+   "subclass": null,
+   "weight": 3,
+   "category": "board"
+  },
+  {
+   "code": "A48",
+   "board_number": 48,
+   "label": "LBBB, incomplete",
+   "superclass": "Intraventricular Conduction",
+   "subclass": null,
+   "weight": 2,
+   "category": "board"
+  },
+  {
+   "code": "A49",
+   "board_number": 49,
+   "label": "Aberrant conduction (including rate-related)",
+   "superclass": "Intraventricular Conduction",
+   "subclass": null,
+   "weight": 2,
+   "category": "board"
+  },
+  {
+   "code": "A50",
+   "board_number": 50,
+   "label": "Intraventricular conduction disturbance, nonspecific type",
+   "superclass": "Intraventricular Conduction",
+   "subclass": null,
+   "weight": 2,
+   "category": "board"
+  },
+  {
+   "code": "A51",
+   "board_number": 51,
+   "label": "Anterolateral myocardial infarction, age recent or probably acute",
+   "superclass": "Myocardial Infarction",
+   "subclass": null,
+   "weight": 4,
+   "category": "board"
+  },
+  {
+   "code": "A52",
+   "board_number": 52,
+   "label": "Anterolateral myocardial infarction, age indeterminate or probably old",
+   "superclass": "Myocardial Infarction",
+   "subclass": null,
+   "weight": 4,
+   "category": "board"
+  },
+  {
+   "code": "A53",
+   "board_number": 53,
+   "label": "Anterior or anteroseptal myocardial infarction, age recent or probably acute",
+   "superclass": "Myocardial Infarction",
+   "subclass": null,
+   "weight": 4,
+   "category": "board"
+  },
+  {
+   "code": "A54",
+   "board_number": 54,
+   "label": "Anterior or anteroseptal myocardial infarction, age indeterminate or probably old",
+   "superclass": "Myocardial Infarction",
+   "subclass": null,
+   "weight": 4,
+   "category": "board"
+  },
+  {
+   "code": "A55",
+   "board_number": 55,
+   "label": "Lateral myocardial infarction, age recent or probably acute",
+   "superclass": "Myocardial Infarction",
+   "subclass": null,
+   "weight": 4,
+   "category": "board"
+  },
+  {
+   "code": "A56",
+   "board_number": 56,
+   "label": "Lateral myocardial infarction, age indeterminate or probably old",
+   "superclass": "Myocardial Infarction",
+   "subclass": null,
+   "weight": 4,
+   "category": "board"
+  },
+  {
+   "code": "A57",
+   "board_number": 57,
+   "label": "Inferior myocardial infarction, age recent or probably acute",
+   "superclass": "Myocardial Infarction",
+   "subclass": null,
+   "weight": 4,
+   "category": "board"
+  },
+  {
+   "code": "A58",
+   "board_number": 58,
+   "label": "Inferior myocardial infarction, age indeterminate or probably old",
+   "superclass": "Myocardial Infarction",
+   "subclass": null,
+   "weight": 4,
+   "category": "board"
+  },
+  {
+   "code": "A59",
+   "board_number": 59,
+   "label": "Posterior myocardial infarction, age recent or probably acute",
+   "superclass": "Myocardial Infarction",
+   "subclass": null,
+   "weight": 4,
+   "category": "board"
+  },
+  {
+   "code": "A60",
+   "board_number": 60,
+   "label": "Posterior myocardial infarction, age indeterminate or probably old",
+   "superclass": "Myocardial Infarction",
+   "subclass": null,
+   "weight": 4,
+   "category": "board"
+  },
+  {
+   "code": "A61",
+   "board_number": 61,
+   "label": "Normal variant, early repolarization",
+   "superclass": "ST, T, U Wave Abnormalities",
+   "subclass": null,
+   "weight": 2,
+   "category": "board"
+  },
+  {
+   "code": "A62",
+   "board_number": 62,
+   "label": "Normal variant, juvenile T waves",
+   "superclass": "ST, T, U Wave Abnormalities",
+   "subclass": null,
+   "weight": 1,
+   "category": "board"
+  },
+  {
+   "code": "A63",
+   "board_number": 63,
+   "label": "Nonspecific ST and/or T wave abnormalities",
+   "superclass": "ST, T, U Wave Abnormalities",
+   "subclass": null,
+   "weight": 2,
+   "category": "board"
+  },
+  {
+   "code": "A64",
+   "board_number": 64,
+   "label": "ST and/or T wave abnormalities suggesting myocardial ischemia",
+   "superclass": "ST, T, U Wave Abnormalities",
+   "subclass": null,
+   "weight": 3,
+   "category": "board"
+  },
+  {
+   "code": "A65",
+   "board_number": 65,
+   "label": "ST and/or T wave abnormalities suggesting myocardial injury",
+   "superclass": "ST, T, U Wave Abnormalities",
+   "subclass": null,
+   "weight": 3,
+   "category": "board"
+  },
+  {
+   "code": "A66",
+   "board_number": 66,
+   "label": "ST and/or T wave abnormalities suggesting electrolyte disturbances",
+   "superclass": "ST, T, U Wave Abnormalities",
+   "subclass": null,
+   "weight": 2,
+   "category": "board"
+  },
+  {
+   "code": "A67",
+   "board_number": 67,
+   "label": "ST and/or T wave abnormalities secondary to hypertrophy",
+   "superclass": "ST, T, U Wave Abnormalities",
+   "subclass": null,
+   "weight": 2,
+   "category": "board"
+  },
+  {
+   "code": "A68",
+   "board_number": 68,
+   "label": "Prolonged Q-T interval",
+   "superclass": "ST, T, U Wave Abnormalities",
+   "subclass": null,
+   "weight": 3,
+   "category": "board"
+  },
+  {
+   "code": "A69",
+   "board_number": 69,
+   "label": "Prominent U waves",
+   "superclass": "ST, T, U Wave Abnormalities",
+   "subclass": null,
+   "weight": 2,
+   "category": "board"
+  },
+  {
+   "code": "A70",
+   "board_number": 70,
+   "label": "Brugada syndrome",
+   "superclass": "Clinical Disorders",
+   "subclass": null,
+   "weight": 3,
+   "category": "board"
+  },
+  {
+   "code": "A71",
+   "board_number": 71,
+   "label": "Digitalis toxicity",
+   "superclass": "Clinical Disorders",
+   "subclass": null,
+   "weight": 3,
+   "category": "board"
+  },
+  {
+   "code": "A72",
+   "board_number": 72,
+   "label": "Torsades de pointes",
+   "superclass": "Clinical Disorders",
+   "subclass": null,
+   "weight": 3,
+   "category": "board"
+  },
+  {
+   "code": "A73",
+   "board_number": 73,
+   "label": "Hyperkalemia",
+   "superclass": "Clinical Disorders",
+   "subclass": null,
+   "weight": 3,
+   "category": "board"
+  },
+  {
+   "code": "A74",
+   "board_number": 74,
+   "label": "Hypokalemia",
+   "superclass": "Clinical Disorders",
+   "subclass": null,
+   "weight": 3,
+   "category": "board"
+  },
+  {
+   "code": "A75",
+   "board_number": 75,
+   "label": "Hypercalcemia",
+   "superclass": "Clinical Disorders",
+   "subclass": null,
+   "weight": 2,
+   "category": "board"
+  },
+  {
+   "code": "A76",
+   "board_number": 76,
+   "label": "Hypocalcemia",
+   "superclass": "Clinical Disorders",
+   "subclass": null,
+   "weight": 2,
+   "category": "board"
+  },
+  {
+   "code": "A77",
+   "board_number": 77,
+   "label": "Dextrocardia, mirror image",
+   "superclass": "Clinical Disorders",
+   "subclass": null,
+   "weight": 2,
+   "category": "board"
+  },
+  {
+   "code": "A78",
+   "board_number": 78,
+   "label": "Acute cor pulmonale including pulmonary embolus",
+   "superclass": "Clinical Disorders",
+   "subclass": null,
+   "weight": 3,
+   "category": "board"
+  },
+  {
+   "code": "A79",
+   "board_number": 79,
+   "label": "Pericardial effusion",
+   "superclass": "Clinical Disorders",
+   "subclass": null,
+   "weight": 3,
+   "category": "board"
+  },
+  {
+   "code": "A80",
+   "board_number": 80,
+   "label": "Acute pericarditis",
+   "superclass": "Clinical Disorders",
+   "subclass": null,
+   "weight": 3,
+   "category": "board"
+  },
+  {
+   "code": "A81",
+   "board_number": 81,
+   "label": "Hypertrophic cardiomyopathy",
+   "superclass": "Clinical Disorders",
+   "subclass": null,
+   "weight": 3,
+   "category": "board"
+  },
+  {
+   "code": "A82",
+   "board_number": 82,
+   "label": "Central nervous system disorder",
+   "superclass": "Clinical Disorders",
+   "subclass": null,
+   "weight": 2,
+   "category": "board"
+  },
+  {
+   "code": "A83",
+   "board_number": 83,
+   "label": "Hypothermia",
+   "superclass": "Clinical Disorders",
+   "subclass": null,
+   "weight": 2,
+   "category": "board"
+  },
+  {
+   "code": "A84",
+   "board_number": 84,
+   "label": "Atrial or coronary sinus pacing",
+   "superclass": "Pacemaker Function",
+   "subclass": null,
+   "weight": 2,
+   "category": "board"
+  },
+  {
+   "code": "A85",
+   "board_number": 85,
+   "label": "Ventricular demand pacemaker (VVI), normally functioning",
+   "superclass": "Pacemaker Function",
+   "subclass": null,
+   "weight": 2,
+   "category": "board"
+  },
+  {
+   "code": "A86",
+   "board_number": 86,
+   "label": "Dual-chamber pacemaker (DDD), normally functioning",
+   "superclass": "Pacemaker Function",
+   "subclass": null,
+   "weight": 2,
+   "category": "board"
+  },
+  {
+   "code": "A87",
+   "board_number": 87,
+   "label": "Pacemaker malfunction, not constantly capturing (atrium or ventricle)",
+   "superclass": "Pacemaker Function",
+   "subclass": null,
+   "weight": 3,
+   "category": "board"
+  },
+  {
+   "code": "A88",
+   "board_number": 88,
+   "label": "Pacemaker malfunction, not constantly sensing (atrium or ventricle)",
+   "superclass": "Pacemaker Function",
+   "subclass": null,
+   "weight": 3,
+   "category": "board"
+  },
+  {
+   "code": "A89",
+   "board_number": 89,
+   "label": "Paced morphology consistent with biventricular pacing or cardiac resynchronization therapy",
+   "superclass": "Pacemaker Function",
+   "subclass": null,
+   "weight": 2,
+   "category": "board"
+  }
+ ]
+}
